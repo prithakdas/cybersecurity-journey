@@ -62,3 +62,13 @@ The profile search result was available, but opening the LinkedIn page directly 
 - **LinkedIn:** Search did not locate a reliable fresh result specific to the user's profile. Direct profile fetch was blocked. No new post, certification, project, or experience update is claimed. [LinkedIn](https://www.linkedin.com/in/prithak-das/)
 - **CTFtime individual:** Direct page fetch was blocked and search did not return a reliable current individual rank or score. No individual result is inferred from team data. [Individual profile](https://ctftime.org/user/261765)
 - **Conclusion:** One notable new team event result was verified (EyesOpenCTF #68). Season ranking metrics were unchanged in the indexed source; no new individual or LinkedIn achievement was verified.
+
+
+## Review log — 2026-11-29
+
+- **CTFtime team:** A newer available indexed result (reported as crawled approximately six days before this review) displays #732 overall, 114.232 rating points, and country #77. Direct access to the team page remains blocked (HTTP 403), so these are cached values—not live-confirmed Nov 29 standings. [Team profile](https://ctftime.org/team/437085)
+- **Additional event rows surfaced:** SpookyCTF 2026 (#274, 880 points); CSCTF 2026 (#416, 1,330); HI Cyber Con 2026 CTF (#488, 814); RSTCON 2026 CTF (#230, 90); and cruXipher 2026 (#224, 300). These are indexed team entries and were not independently verified against each event scoreboard. They are recorded in the [Nov 29 indexed snapshot](../CTF/CTFtime-team-snapshot-2026-11-29.md).
+- **Ranking discrepancy:** Another indexed result still shows #675 / 113.963 points / country #67. Because the profile is blocked and cache snapshots conflict, no ranking trend or rank change is asserted.
+- **LinkedIn:** The public indexed profile continues to show education, certifications, and projects, but no fresh post or profile change was verified. Search result is not a current activity feed. [LinkedIn](https://www.linkedin.com/in/prithak-das/)
+- **CTFtime individual:** No reliable current individual rank, score, or placement was verified. No team results are attributed to the individual profile. [Individual profile](https://ctftime.org/user/261765)
+- **Conclusion:** No new personal achievement or individual result was verified. This review documents the latest available indexed team data with explicit cache and access limitations.
