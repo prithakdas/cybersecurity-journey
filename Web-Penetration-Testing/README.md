@@ -276,3 +276,14 @@ Record completed lab work separately in [Daily Logs](../Daily-Logs/README.md). D
 ---
 
 `root@lordkraken:~/cybersecurity-journey/Web-Penetration-Testing$`
+
+
+## Beginner learning notes
+
+Start with these foundational articles before using the assessment checklist:
+
+- [Web Fundamentals](./Web-Fundamentals.md) — how browser, server, application, and data flows fit together.
+- [HTTP Basics](./HTTP-Basics.md) — requests, responses, methods, headers, and status codes.
+- [Authentication vs. Authorization](./Authentication-vs-Authorization.md) — identity versus permissions, with a safe role/object practice matrix.
+
+These are learning references, not completed hands-on activities. Log practice separately after doing it.
