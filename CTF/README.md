@@ -20,7 +20,8 @@ For the Love at First Breach room, use the **quick summary** for a high-level re
 
 ## Competition tracking
 
-- [Latest selected-results snapshot — 2026-11-28](./CTFtime-team-snapshot-2026-11-28.md)
+- [Latest indexed profile review — 2026-11-29](./CTFtime-team-snapshot-2026-11-29.md) — cached profile data; ranking values are not live-confirmed
+- [Selected-results snapshot — 2026-11-28](./CTFtime-team-snapshot-2026-11-28.md)
 - [Previous Syntax Terror snapshot — 2026-11-27](./CTFtime-team-snapshot-2026-11-27.md)
 - [Historical Syntax Terror snapshot — 2026-11-25](./CTFtime-2026-snapshot-2026-11-25.md)
 - [Live Syntax Terror team profile](https://ctftime.org/team/437085)
