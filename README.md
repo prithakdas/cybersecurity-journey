@@ -38,7 +38,7 @@ See the [LinkedIn profile](https://www.linkedin.com/in/prithak-das/) for the pub
 |---|---|
 | Web Security / VAPT | Web application testing, methodology, findings, and remediation — [web testing reference](./Web-Penetration-Testing/README.md) |
 | API Security | API fundamentals, authorization, authentication, and OWASP API risks — [starter checklist](./API-Security/README.md) |
-| CTF Practice | Challenge notes, investigation steps, and lessons learned — [CTF index](./CTF/README.md) |
+| CTF Practice | Challenge notes, investigation steps, and lessons learned — [CTF index](./CTF/README.md); recent [L3m0n Chapter 0 write-up](./CTF/L3m0n-CTF-2026-Quals-Chapter-0.md) |
 | Bug Bounty | Scope-aware research, validation, and responsible reporting — [notes](./Bug-Bounty/README.md) |
 | Active Directory | Enumeration, attack paths, and Windows domain security — [assessment checklist](./Active-Directory/README.md) |
 | Cloud Security | Core cloud concepts, configuration review, and security testing — [notes](./Cloud-Security/README.md) |
@@ -77,8 +77,11 @@ cybersecurity-journey/
 │   └── 2026/
 │       ├── November/README.md
 │       └── December/README.md
+├── Certifications/
+│   └── README.md
 ├── CTF/
 │   ├── README.md
+│   ├── L3m0n-CTF-2026-Quals-Chapter-0.md
 │   ├── Competition-Certificates-2026.md
 │   ├── c4ptur3-th3-fl4g.md
 │   ├── dalctf-2026.md
