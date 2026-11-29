@@ -36,14 +36,14 @@ See the [LinkedIn profile](https://www.linkedin.com/in/prithak-das/) for the pub
 
 | Domain | What I'm working on |
 |---|---|
-| Web Security / VAPT | Web application testing, methodology, findings, and remediation — [web testing reference](./Web-Penetration-Testing/README.md); [beginner notes](./Web-Penetration-Testing/Web-Fundamentals.md); [HTTP basics](./Web-Penetration-Testing/HTTP-Basics.md); [authentication vs authorization](./Web-Penetration-Testing/Authentication-vs-Authorization.md); [sanitized assessment portfolio](./Assessments/README.md) |
+| Web Security / VAPT | Web application testing, methodology, findings, and remediation — [web testing reference](./Web-Penetration-Testing/README.md); [beginner notes](./Web-Penetration-Testing/Web-Fundamentals.md); [assessment-derived vulnerability notes](./Web-Penetration-Testing/Assessment-Derived-Learning.md); [sanitized assessment portfolio](./Assessments/README.md) |
 | API Security | API fundamentals, authorization, authentication, and OWASP API risks — [starter checklist](./API-Security/README.md) |
 | CTF Practice | Challenge notes, investigation steps, and lessons learned — [CTF index](./CTF/README.md); recent [L3m0n Chapter 0 write-up](./CTF/L3m0n-CTF-2026-Quals-Chapter-0.md) |
 | Bug Bounty | Scope-aware research, validation, and responsible reporting — [notes](./Bug-Bounty/README.md) |
 | Active Directory | Enumeration, attack paths, and Windows domain security — [assessment checklist](./Active-Directory/README.md) |
 | Cloud Security | Core cloud concepts, configuration review, and security testing — [notes](./Cloud-Security/README.md) |
 | LLM Security | Understanding and testing risks in AI-enabled applications — [notes](./LLM-Security/README.md) |
-| Tools & Labs | Practical notes, commands, configurations, and reproducible experiments — [notes](./Tools-and-Labs/README.md) |
+| Tools & Labs | Practical notes, commands, configurations, and reproducible experiments — [notes](./Tools-and-Labs/README.md); [tool inventory](./Tools-and-Labs/Tool-Inventory.md) |
 
 ## `$ certifications`
 
@@ -95,13 +95,15 @@ cybersecurity-journey/
 ├── Web-Penetration-Testing/README.md
 │   ├── Web-Fundamentals.md
 │   ├── HTTP-Basics.md
-│   └── Authentication-vs-Authorization.md
+│   ├── Authentication-vs-Authorization.md
+│   └── Assessment-Derived-Learning.md
 ├── API-Security/README.md
 ├── Bug-Bounty/README.md
 ├── Active-Directory/README.md
 ├── Cloud-Security/README.md
 ├── LLM-Security/README.md
 ├── Tools-and-Labs/README.md
+│   └── Tool-Inventory.md
 └── Resources/
     ├── README.md
     └── Profile-Tracking.md
