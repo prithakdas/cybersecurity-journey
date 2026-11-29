@@ -63,7 +63,7 @@ Selected 2026 **team** results for Syntax Terror. The showcase prioritizes stron
 - **boroCTF 2026:** **#129**, 9,600 points.
 - **Sieberrsec CTF 7.0:** **#143 / 216 teams**, 600 points.
 
-[Selected CTF results →](./CTF/Competition-Certificates-2026.md) · [Dated CTFtime snapshot →](./CTF/CTFtime-team-snapshot-2026-11-28.md)
+[Selected CTF results →](./CTF/Competition-Certificates-2026.md) · [Latest indexed CTFtime review — 2026-11-29 →](./CTF/CTFtime-team-snapshot-2026-11-29.md) · [Previous snapshot — 2026-11-28](./CTF/CTFtime-team-snapshot-2026-11-28.md)
 
 *These are team placements credited to Syntax Terror, not individual ranks or global CTFtime season rankings.*
 
@@ -89,7 +89,8 @@ cybersecurity-journey/
 │   ├── love-at-first-breach-tryhackme.md
 │   ├── CTFtime-2026-snapshot-2026-11-25.md
 │   ├── CTFtime-team-snapshot-2026-11-27.md
-│   └── CTFtime-team-snapshot-2026-11-28.md
+│   ├── CTFtime-team-snapshot-2026-11-28.md
+│   └── CTFtime-team-snapshot-2026-11-29.md
 ├── Web-Penetration-Testing/README.md
 ├── API-Security/README.md
 ├── Bug-Bounty/README.md
@@ -120,7 +121,8 @@ See [Daily-Logs/README.md](Daily-Logs/README.md) for the logging guide and entry
 - [CTFtime — Syntax Terror team](https://ctftime.org/team/437085)
 - [CTFtime — LordKraken individual profile](https://ctftime.org/user/261765)
 - [Dated public-profile tracking notes](Resources/Profile-Tracking.md)
-- [Latest indexed CTFtime team snapshot — 2026-11-28](CTF/CTFtime-team-snapshot-2026-11-28.md)
+- [Latest indexed CTFtime team review — 2026-11-29](CTF/CTFtime-team-snapshot-2026-11-29.md)
+- [Previous CTFtime snapshot — 2026-11-28](CTF/CTFtime-team-snapshot-2026-11-28.md)
 - [Historical CTFtime snapshot — 2026-11-25](CTF/CTFtime-2026-snapshot-2026-11-25.md)
 
 CTFtime team placements are kept separate from individual results. Ranking snapshots are date-stamped because they can change.
