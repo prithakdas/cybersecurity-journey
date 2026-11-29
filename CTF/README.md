@@ -1,6 +1,6 @@
 # CTF Write-ups & Challenge Notes
 
-Write-ups and summaries based on my completed CTF and TryHackMe notes. Flags, credentials, and sensitive values are intentionally omitted.
+Write-ups and summaries based on completed CTF and TryHackMe work. Flags, credentials, and sensitive values are intentionally omitted from public reporting when appropriate; challenge-specific flag strings in individual write-ups are retained only as challenge evidence.
 
 ## Challenge write-ups
 
@@ -8,6 +8,7 @@ Write-ups and summaries based on my completed CTF and TryHackMe notes. Flags, cr
 |---|---|---|---|
 | [c4ptur3-th3-fl4g](./c4ptur3-th3-fl4g.md) | TryHackMe | Encoding, CyberChef, spectrograms, steganography | Summary |
 | [DALCTF 2026](./dalctf-2026.md) | DALCTF 2026 | Web, source inspection, PDF analysis, RSA, HID forensics, geolocation | Detailed notes |
+| [L3m0n CTF 2026 Quals — Chapter 0](./L3m0n-CTF-2026-Quals-Chapter-0.md) | L3m0nCTF Beginner Labs | Cryptography, pwn, web, reverse engineering, digital forensics | 15-challenge notes; some original inputs/transcripts unavailable |
 | [Love at First Breach — quick summary](./love-at-first-breach.md) | TryHackMe | Web vulnerabilities across 10 challenges | Concise overview |
 | [Love at First Breach — detailed walkthrough](./love-at-first-breach-tryhackme.md) | TryHackMe | LFI, exposed credentials, RSA signatures, Next.js, prompt injection, JWT, file uploads, stored XSS, IDOR, MD5 collision | Expanded walkthrough |
 
@@ -29,8 +30,8 @@ Team placements and individual results are tracked separately. Snapshots are his
 
 ## Documentation rules
 
-- These notes summarize supplied personal PDFs; gaps are not filled with guesses.
-- Flags, credentials, private target data, and sensitive engagement information are intentionally omitted.
+- Challenge notes are based on the user's actual solving activity and retained evidence; unavailable inputs or transcripts are explicitly noted.
+- Flags, credentials, private target data, and sensitive engagement information are intentionally omitted where appropriate.
 - Practice only in authorized CTF instances and lab environments.
 - Prefer reproducible methodology and explain the evidence behind conclusions.
 - Attribute team results to the team; do not present them as individual placements.
