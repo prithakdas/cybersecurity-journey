@@ -36,7 +36,7 @@ See the [LinkedIn profile](https://www.linkedin.com/in/prithak-das/) for the pub
 
 | Domain | What I'm working on |
 |---|---|
-| Web Security / VAPT | Web application testing, methodology, findings, and remediation — [web testing reference](./Web-Penetration-Testing/README.md) |
+| Web Security / VAPT | Web application testing, methodology, findings, and remediation — [web testing reference](./Web-Penetration-Testing/README.md); [sanitized assessment portfolio](./Assessments/README.md) |
 | API Security | API fundamentals, authorization, authentication, and OWASP API risks — [starter checklist](./API-Security/README.md) |
 | CTF Practice | Challenge notes, investigation steps, and lessons learned — [CTF index](./CTF/README.md); recent [L3m0n Chapter 0 write-up](./CTF/L3m0n-CTF-2026-Quals-Chapter-0.md) |
 | Bug Bounty | Scope-aware research, validation, and responsible reporting — [notes](./Bug-Bounty/README.md) |
@@ -91,6 +91,7 @@ cybersecurity-journey/
 │   ├── CTFtime-team-snapshot-2026-11-27.md
 │   ├── CTFtime-team-snapshot-2026-11-28.md
 │   └── CTFtime-team-snapshot-2026-11-29.md
+├── Assessments/README.md
 ├── Web-Penetration-Testing/README.md
 ├── API-Security/README.md
 ├── Bug-Bounty/README.md
