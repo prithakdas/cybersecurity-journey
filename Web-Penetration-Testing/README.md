@@ -287,3 +287,8 @@ Start with these foundational articles before using the assessment checklist:
 - [Authentication vs. Authorization](./Authentication-vs-Authorization.md) — identity versus permissions, with a safe role/object practice matrix.
 
 These are learning references, not completed hands-on activities. Log practice separately after doing it.
+
+
+## Learning notes from assessment themes
+
+- [Assessment-derived vulnerability learning notes](./Assessment-Derived-Learning.md) — generalized IDOR, broken access control, SQL injection, XSS, SSTI, session security, configuration exposure, authentication controls, upload risks, and bulk-operation abuse. These are study notes, not new client disclosures.
