@@ -286,6 +286,7 @@ Start with these foundational articles before using the assessment checklist:
 - [HTTP Basics](./HTTP-Basics.md) — requests, responses, methods, headers, and status codes.
 - [Authentication vs. Authorization](./Authentication-vs-Authorization.md) — identity versus permissions, with a safe role/object practice matrix.
 - [IDOR & BOLA: Object-Level Authorization](./IDOR-BOLA-Object-Level-Authorization.md) — controlled two-account test workflow, Burp Repeater comparison, validation pitfalls, and remediation.
+- [Sensitive Information & Configuration Exposure](./Sensitive-Information-Configuration-Exposure.md) — safe review of client-visible assets, backups, debug output, secrets, validation, remediation, and reporting.
 
 These are learning references, not completed hands-on activities. Log practice separately after doing it.
 
