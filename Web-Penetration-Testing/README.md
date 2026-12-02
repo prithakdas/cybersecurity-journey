@@ -285,6 +285,7 @@ Start with these foundational articles before using the assessment checklist:
 - [Web Fundamentals](./Web-Fundamentals.md) — how browser, server, application, and data flows fit together.
 - [HTTP Basics](./HTTP-Basics.md) — requests, responses, methods, headers, and status codes.
 - [Authentication vs. Authorization](./Authentication-vs-Authorization.md) — identity versus permissions, with a safe role/object practice matrix.
+- [Session Management Security Testing](./Session-Management-Security-Testing.md) — session rotation, fixation, logout invalidation, timeout, cookie protections, and a controlled Burp workflow.
 - [IDOR & BOLA: Object-Level Authorization](./IDOR-BOLA-Object-Level-Authorization.md) — controlled two-account test workflow, Burp Repeater comparison, validation pitfalls, and remediation.
 - [Sensitive Information & Configuration Exposure](./Sensitive-Information-Configuration-Exposure.md) — safe review of client-visible assets, backups, debug output, secrets, validation, remediation, and reporting.
 
