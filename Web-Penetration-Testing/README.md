@@ -288,6 +288,7 @@ Start with these foundational articles before using the assessment checklist:
 - [Session Management Security Testing](./Session-Management-Security-Testing.md) — session rotation, fixation, logout invalidation, timeout, cookie protections, and a controlled Burp workflow.
 - [IDOR & BOLA: Object-Level Authorization](./IDOR-BOLA-Object-Level-Authorization.md) — controlled two-account test workflow, Burp Repeater comparison, validation pitfalls, and remediation.
 - [Sensitive Information & Configuration Exposure](./Sensitive-Information-Configuration-Exposure.md) — safe review of client-visible assets, backups, debug output, secrets, validation, remediation, and reporting.
+- [SQL Injection (SQLi)](./SQL-Injection-Testing-and-Prevention.md) — input mapping, cautious validation, Burp Repeater workflow, false-positive handling, parameterized-query remediation, and reporting.
 
 These are learning references, not completed hands-on activities. Log practice separately after doing it.
 
