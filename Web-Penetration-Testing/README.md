@@ -290,6 +290,7 @@ Start with these foundational articles before using the assessment checklist:
 - [Sensitive Information & Configuration Exposure](./Sensitive-Information-Configuration-Exposure.md) — safe review of client-visible assets, backups, debug output, secrets, validation, remediation, and reporting.
 - [SQL Injection (SQLi)](./SQL-Injection-Testing-and-Prevention.md) — input mapping, cautious validation, Burp Repeater workflow, false-positive handling, parameterized-query remediation, and reporting.
 - [Cross-Site Scripting (XSS)](./Cross-Site-Scripting-XSS-Testing-and-Prevention.md) — reflected, stored, and DOM-based XSS; source-to-sink analysis, context-aware encoding, safe DOM handling, Burp/browser validation, and remediation.
+- [Server-Side Template Injection (SSTI)](./Server-Side-Template-Injection-SSTI.md) — trusted template source versus untrusted data, safe validation boundaries, Burp workflow, false-positive handling, and remediation.
 
 These are learning references, not completed hands-on activities. Log practice separately after doing it.
 
