@@ -2,6 +2,9 @@
 
 Practical tool notes, safe command references, lab configurations, troubleshooting, and reproducible experiments.
 
+## Focused workflow guides
+
+- [Burp Suite — Web Testing Workflow Reference](./Burp-Suite-Workflow-Reference.md) — scope setup, Proxy/Repeater workflow, HTTP evidence interpretation, limitations, safe handling, and official documentation. Educational reference; not a completion log.
 
 ## Tool inventory
 
