@@ -2,6 +2,10 @@
 
 > **Status:** Study/reference notes, not a record of completed testing. Hands-on practice should be logged separately after work in an authorized lab.
 
+## Focused guides
+
+- [API authorization testing — BOLA, function access, and property controls](./API-Authorization-Testing-BOLA-and-Access-Control.md)
+
 ## Learning objectives
 
 - Understand HTTP requests, responses, headers, JSON, authentication, and API schemas.
