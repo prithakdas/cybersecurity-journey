@@ -5,6 +5,7 @@ Practical tool notes, safe command references, lab configurations, troubleshooti
 ## Focused workflow guides
 
 - [Burp Suite — Web Testing Workflow Reference](./Burp-Suite-Workflow-Reference.md) — scope setup, Proxy/Repeater workflow, HTTP evidence interpretation, limitations, safe handling, and official documentation. Educational reference; not a completion log.
+- [Nmap — Network Discovery & Service Enumeration](./Nmap-Network-Discovery-Reference.md) — scope-first host discovery, restrained port checks, service/version interpretation, output formats, limitations, and safe reporting. Educational reference; example commands are not completed scan records.
 
 ## Tool inventory
 
