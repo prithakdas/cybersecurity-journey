@@ -43,7 +43,7 @@ See the [LinkedIn profile](https://www.linkedin.com/in/prithak-das/) for the pub
 | Active Directory | Enumeration, attack paths, and Windows domain security — [assessment checklist](./Active-Directory/README.md) |
 | Cloud Security | Core cloud concepts, configuration review, and security testing — [notes](./Cloud-Security/README.md) |
 | LLM Security | Understanding and testing risks in AI-enabled applications — [notes](./LLM-Security/README.md) |
-| Tools & Labs | Practical notes, commands, configurations, and reproducible experiments — [notes](./Tools-and-Labs/README.md); [Burp Suite workflow reference](./Tools-and-Labs/Burp-Suite-Workflow-Reference.md); [tool inventory](./Tools-and-Labs/Tool-Inventory.md) |
+| Tools & Labs | Practical notes, commands, configurations, and reproducible experiments — [notes](./Tools-and-Labs/README.md); [Burp Suite workflow reference](./Tools-and-Labs/Burp-Suite-Workflow-Reference.md); [Nmap network discovery reference](./Tools-and-Labs/Nmap-Network-Discovery-Reference.md); [tool inventory](./Tools-and-Labs/Tool-Inventory.md) |
 
 ## `$ certifications`
 
@@ -103,13 +103,16 @@ cybersecurity-journey/
 │   ├── Cross-Site-Scripting-XSS-Testing-and-Prevention.md
 │   ├── Server-Side-Template-Injection-SSTI.md
 │   └── Assessment-Derived-Learning.md
-├── API-Security/README.md
+├── API-Security/
+│   ├── README.md
+│   └── API-Authorization-Testing-BOLA-and-Access-Control.md
 ├── Bug-Bounty/README.md
 ├── Active-Directory/README.md
 ├── Cloud-Security/README.md
 ├── LLM-Security/README.md
 ├── Tools-and-Labs/README.md
 │   ├── Burp-Suite-Workflow-Reference.md
+│   ├── Nmap-Network-Discovery-Reference.md
 │   └── Tool-Inventory.md
 └── Resources/
     ├── README.md
